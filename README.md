@@ -3,6 +3,16 @@
 > **Use this when:** a Microsoft 365 GCC tenant wants a second copy of Exchange mailboxes and SharePoint files in its own Azure subscription, kept for ~30 days, run on a schedule with no third-party backup product, under a compliance framework (CMMC / NIST 800-171).
 > **Platforms:** Microsoft 365 GCC (Moderate), Microsoft Graph (app-only), Azure Automation (runbooks, managed identity, Hybrid Runbook Worker), Azure Key Vault, Azure Blob Storage with lifecycle management · **Effort:** 3–5 days · **Risk:** Low for production data (read-only), Medium for cost and permissions
 
+**At a glance**
+
+```mermaid
+flowchart LR
+  A["Microsoft 365<br/>mailboxes + SharePoint"] --> B["Azure Automation<br/>runbook schedule"]
+  B --> C["Export via<br/>Graph or eDiscovery"]
+  C --> D["Azure Storage<br/>in same tenant"]
+  D --> E["Retention and<br/>immutability"]
+```
+
 ## Contents
 - [Repository contents](#repository-contents)
 - [1. Overview & scope](#1-overview--scope)
