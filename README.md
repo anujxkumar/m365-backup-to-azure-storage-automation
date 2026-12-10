@@ -3,6 +3,13 @@
 > **Use this when:** a Microsoft 365 GCC tenant wants a second copy of Exchange mailboxes and SharePoint files in its own Azure subscription, kept for ~30 days, run on a schedule with no third-party backup product, under a compliance framework (CMMC / NIST 800-171).
 > **Platforms:** Microsoft 365 GCC (Moderate), Microsoft Graph (app-only), Azure Automation (runbooks, managed identity, Hybrid Runbook Worker), Azure Key Vault, Azure Blob Storage with lifecycle management · **Effort:** 3–5 days · **Risk:** Low for production data (read-only), Medium for cost and permissions
 
+> [!NOTE]
+> **In plain words:** Microsoft keeps your email and files running, but having a second copy that you own is still sensible. This guide builds a scheduled job that copies mailboxes and SharePoint files into your own Azure storage, keeps them for about 30 days and deletes old copies automatically. It also explains when Microsoft's own backup service is the better choice.
+>
+> **Who it helps:** Microsoft 365 organisations, including government cloud, that need their own backup copy for compliance.  
+> **What you end up with:** A scheduled, logged, locked-down backup copy in storage you own.  
+> **Real-world size:** 3–5 days.
+
 **At a glance**
 
 ```mermaid
