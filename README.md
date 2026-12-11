@@ -161,6 +161,15 @@ The solution only reads from Microsoft 365. To remove it: unlink schedules, dele
 - [ ] Schedules, alert rule and on-call mailbox documented
 - [ ] Restore drill evidence saved (screenshots/log)
 
+## Symptoms and error messages this guide helps with
+
+If you searched for one of these, you're in the right place:
+
+- **Export Microsoft 365 mailboxes and SharePoint files to Azure Blob storage**: Automation runbook design.
+- **Microsoft Graph app-only access to mailboxes: limit with an application access policy**: Scoping permissions.
+- **Azure Automation Hybrid Worker with a Key Vault certificate**: Authentication setup.
+- **Microsoft Graph throttling (HTTP 429) during export**: Retry and batching.
+
 ## References
 **Microsoft Learn**
 - [Microsoft 365 Backup overview (available for GCC)](https://learn.microsoft.com/microsoft-365/backup/backup-overview)
